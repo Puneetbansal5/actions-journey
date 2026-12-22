@@ -7,4 +7,4 @@ jobs:
     steps:
       - name: describe the run and os
         run: |
-          echo "OSname :$${runner.os}}
+          echo "OSname :$${runner.os}}"
