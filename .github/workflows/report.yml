@@ -1,0 +1,8 @@
+name: report
+on: push
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - name: datein report
+        run: $date>>report.txt
