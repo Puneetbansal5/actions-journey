@@ -1,12 +1,9 @@
-name: pipeline
+name: release
 on: push
 jobs:
   checks:
-    uses: ./.github/workflows/checks.yml
+    uses: ./.github/workflows/notify.yml
     with:
-      python-version: "3.12"
-    
+      environment: production
     secrets:
       NOTIFY_TOKEN: ${{ secrets.NOTIFY_TOKEN }}
-
-
