@@ -10,7 +10,7 @@ jobs:
       - name: upload artifact
         uses: actions/upload-artifact@v4
         with:
-           name: date-report
+           name: build-report
            path: report.txt
            retention-days: 5
   
