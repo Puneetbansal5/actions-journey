@@ -1,0 +1,12 @@
+name: pipeline
+on: push
+jobs:
+  checks:
+    uses: ./.github/workflows/checks.yml
+    with:
+      python-version: "3.12"
+    
+    secrets:
+      NOTIFY_TOKEN: ${{ secrets.NOTIFY_TOKEN }}
+
+
