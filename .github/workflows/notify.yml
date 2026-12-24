@@ -1,0 +1,17 @@
+name: notify
+on:
+  workflow_call:
+    inputs:
+      environment:
+        required: true
+        type: string
+    secrets:
+      NOTIFY_TOKEN:
+        required: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: echoes the input
+        run: echo "${{ inputs.environment }}"
+
