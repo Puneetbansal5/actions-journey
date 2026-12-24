@@ -1,0 +1,10 @@
+name: composite action
+description: print the branch and commit message
+
+runs:
+  using: composite
+  steps:
+    - run: echo "${{ github.sha }}"
+      shell: bash
+    - run: echo "${{ github.ref_name }}"
+      shell: bash
